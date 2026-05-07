@@ -1,0 +1,78 @@
+{
+    "middleware": {
+        "palabra": "Middleware",
+        "definicion": "Software que actúa como puente entre un sistema operativo o base de datos y aplicaciones, facilitando la comunicación y gestión de datos."
+    },
+    "microservicios": {
+        "palabra": "Microservicios",
+        "definicion": "Arquitectura que estructura una aplicación como una colección de servicios pequeños, acoplados de forma débil y desplegables de forma independiente."
+    },
+    "interoperabilidad": {
+        "palabra": "Interoperabilidad",
+        "definicion": "Capacidad de diferentes sistemas, dispositivos o aplicaciones para conectarse, comunicarse y trabajar juntos sin restricciones."
+    },
+    "orquestación": {
+        "palabra": "Orquestación",
+        "definicion": "Coordinación y gestión automatizada de sistemas informáticos, middleware, y servicios para ejecutar un flujo de trabajo complejo."
+    },
+    "ipaas": {
+        "palabra": "iPaaS",
+        "definicion": "Plataforma de Integración como Servicio. Conjunto de servicios en la nube para integrar aplicaciones y datos en entornos híbridos."
+    },
+    "soa": {
+        "palabra": "SOA",
+        "definicion": "Arquitectura Orientada a Servicios. Estilo de diseño de software donde los servicios se proporcionan a los componentes mediante protocolos de comunicación a través de una red."
+    },
+    "esb": {
+        "palabra": "ESB",
+        "definicion": "Bus de Servicios Empresariales. Modelo de arquitectura para la comunicación entre aplicaciones de software que interactúan en una arquitectura orientada a servicios (SOA)."
+    },
+    "json": {
+        "palabra": "JSON",
+        "definicion": "JavaScript Object Notation. Formato de texto ligero para el intercambio de datos, fácil de leer y escribir para humanos y máquinas."
+    },
+    "soap": {
+        "palabra": "SOAP",
+        "definicion": "Protocolo estándar que define cómo dos objetos en diferentes procesos pueden comunicarse por medio de intercambio de datos XML."
+    },
+    "kafka": {
+        "palabra": "Kafka",
+        "definicion": "Plataforma de transmisión de eventos distribuidos de código abierto utilizada para canalizaciones de datos y análisis de streaming de alto rendimiento."
+    },
+    "corba": {
+        "palabra": "CORBA",
+        "definicion": "Estándar para la interoperabilidad de componentes de software en sistemas distribuidos, sin importar el lenguaje de programación en el que estén escritos."
+    },
+    "rpc": {
+        "palabra": "RPC",
+        "definicion": "Llamada a Procedimiento Remoto. Protocolo que permite a un programa ejecutar código en otra máquina de forma transparente."
+    },
+    "api gateway": {
+        "palabra": "API Gateway",
+        "definicion": "Servidor que actúa como un único punto de entrada (API) para un grupo de microservicios, manejando el enrutamiento, la composición y la traducción de protocolos."
+    },
+    "contenedores": {
+        "palabra": "Contenedores",
+        "definicion": "Paquetes de software estandarizados que contienen todos los elementos necesarios para ejecutarse en cualquier entorno (código, runtime, herramientas del sistema)."
+    },
+    "kubernetes": {
+        "palabra": "Kubernetes",
+        "definicion": "Plataforma de código abierto para automatizar la implementación, el escalado y la gestión de aplicaciones en contenedores."
+    },
+    "enrutamiento": {
+        "palabra": "Enrutamiento",
+        "definicion": "Proceso de selección de un camino para el tráfico en una red o entre o a través de múltiples redes."
+    },
+    "asincrónico": {
+        "palabra": "Asincrónico",
+        "definicion": "Tipo de comunicación o procesamiento donde las tareas no ocurren al mismo tiempo; el sistema no espera una respuesta inmediata para continuar funcionando."
+    },
+    "integración empresarial": {
+        "palabra": "Integración empresarial",
+        "definicion": "Uso de tecnologías y metodologías para conectar aplicaciones, datos, nubes y dispositivos dentro del ecosistema de TI de una organización."
+    },
+    "mom": {
+        "palabra": "MOM",
+        "definicion": "Es una infraestructura de software que permite a diferentes aplicaciones y sistemas distribuidos comunicarse e intercambiar datos enviando y recibiendo mensajes de forma asíncrona."
+    }
+}
